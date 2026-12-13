@@ -1,7 +1,4 @@
 # SebasPicks
-
-Recomendador de películas con interfaz inspirada en Letterboxd. Proyecto integrador de **Inteligencia Artificial** y **Tópicos Avanzados de Ingeniería de Software**.
-
 ## Qué hace
 
 - **Por género**: filtra por género y rating mínimo, y ordena los resultados.
